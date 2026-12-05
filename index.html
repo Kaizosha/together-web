@@ -4,7 +4,6 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <script>document.documentElement.classList.add("product-page-booting");</script>
     <meta name="theme-color" content="#101010" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#f4f4ef" media="(prefers-color-scheme: light)">
     <title>Together — Kaizōsha</title>
@@ -14,9 +13,9 @@
     <meta name="publisher" content="Kaizōsha">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="application-name" content="Together">
-    <link rel="icon" type="image/png" sizes="1024x1024" href="/icon.png?v=20260820-compact-mark">
-    <link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg?v=20260820-live-text-mark">
-    <link rel="apple-touch-icon" href="/icon.png?v=20260820-compact-mark">
+    <link rel="icon" type="image/png" sizes="1024x1024" href="/icon.png?v=7654862f48">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="/icon.svg?v=f5e8ac2542">
+    <link rel="apple-touch-icon" href="/icon.png?v=7654862f48">
     <link rel="manifest" href="/site.webmanifest?v=20260820-live-text-icon">
     <link rel="canonical" href="https://together.kaizosha.org/">
     <meta property="og:title" content="Together — Kaizōsha">
@@ -54,19 +53,18 @@
         }
       }
     </script>
-    <link rel="stylesheet" href="/assets/styles/brand.css?v=20260828-language-catalog-43">
-    <link rel="stylesheet" href="/assets/styles/markdown.css?v=20260925-language-status-1">
-    <link rel="stylesheet" href="/assets/styles/site-language.css?v=20260925-code-only-1">
-    <script src="/assets/scripts/site-language.js?v=20260925-code-only-1" defer></script>
-    <link rel="stylesheet" href="/assets/styles/together.css?v=20260821-seamless-handoff-v2">
-    <script src="/assets/scripts/site-motion.js?v=20260818-dynamic-grid" defer></script>
-    <link rel="stylesheet" href="/assets/styles/product-model.css?v=656095d6eeb8">
-    <script src="/assets/scripts/product-model.js?v=3aabcb968b8a" defer></script>
+    <link rel="stylesheet" href="/assets/styles/brand.css?v=4722d669ef">
+    <link rel="stylesheet" href="/assets/styles/markdown.css?v=f3e9477d63">
+    <link rel="stylesheet" href="/assets/styles/site-language.css?v=d9aabfd9d6">
+    <script src="/assets/scripts/site-language.js?v=99f9ce0a7e" defer></script>
+    <link rel="stylesheet" href="/assets/styles/product.css?v=447e5b4ff4">
+    <script src="/assets/scripts/product.js?v=7b4557273c"></script>
+    <script src="/assets/scripts/site-motion.js?v=8f8a5d2fc3" defer></script>
   </head>
   <body data-page-family="directory" data-page="together">
     <a class="skip-link" href="#together-detail">Skip to Together details</a>
     <main
-      class="home-main together-main"
+      class="home-main product-main"
       id="main-content"
       data-file="TOGETHER / README.md"
       data-active-product="Together"
@@ -77,7 +75,7 @@
     >
       <header class="home-toolbar">
         <span class="home-toolbar__file" aria-hidden="true">[ TOGETHER / README.md ]</span>
-        <nav class="home-pagination together-return" aria-label="Product navigation">
+        <nav class="home-pagination product-return" aria-label="Product navigation">
           <a href="https://morph.kaizosha.org/" data-product-previous aria-label="Open the previous Kaizōsha product, Morph">[ PREV ]</a>
           <span aria-hidden="true">/</span>
           <a href="https://sekai.kaizosha.org/" data-product-next aria-label="Open the next Kaizōsha product, Sekai">[ NEXT ]</a>
@@ -87,13 +85,13 @@
       <div class="home-products has-active" role="list" aria-label="Kaizōsha products">
         <article class="product-cell is-active" data-product-slot="top-left" role="listitem">
           <div
-            class="product-cell__content together-scroll"
+            class="product-cell__content product-scroll"
             id="together-detail"
             role="region"
             aria-labelledby="product-title"
             tabindex="0"
           >
-            <div class="together-lead">
+            <div class="product-lead">
               <h1 class="product-cell__heading" id="product-title">
                 <span class="product-cell__name">Together</span>
               </h1>
@@ -106,59 +104,32 @@
                 <div class="product-cell__actions">
                   <a href="https://kaizosha.org/" aria-label="Close Together and return to the Kaizōsha product directory">[ CLOSE ]</a>
                   <a class="product-cell__explore" href="#about" aria-label="Explore Together details">[ EXPLORE ↗ ]</a>
-                  <a href="#together-model" data-model-link>[ TRY THE MODEL ↓ ]</a>
                 </div>
-                <a class="product-cell__scroll-cue together-cue" href="#about" data-product-cue>[ SCROLL TO OPEN Together ↓ ]</a>
+                <a class="product-cell__scroll-cue product-cue" href="#about" ><span class="product-cue__fine">[ SCROLL TO OPEN Together ↓ ]</span><span class="product-cue__touch">[ SWIPE UP TO OPEN Together ↑ ]</span></a>
               </div>
             </div>
 
-            <div class="together-continuation">
-              <section class="together-section" id="about" aria-labelledby="about-title">
-                <p class="together-section__index" aria-hidden="true">01 / ABOUT</p>
-                <h2 class="together-section__title" id="about-title">About</h2>
+            <div class="product-continuation">
+              <section class="product-section" id="about" aria-labelledby="about-title">
+                <p class="product-section__index" aria-hidden="true">01 / ABOUT</p>
+                <h2 class="product-section__title" id="about-title">About</h2>
                 <p>
                   Watch imported videos with captions, follow the transcript, and save a caption file or a new captioned video. Together processes your media on your device.
                 </p>
                 <p>Made in India by Kaizōsha.</p>
-                <ol class="together-steps">
+                <ol class="product-steps">
                   <li>Import videos from Photos, Files, a folder, or Open In. Find them again in your local library.</li>
                   <li>Confirm the spoken language and choose a translation language when you want one.</li>
                   <li>Watch with realtime or existing captions.</li>
                   <li>Search the transcript, replay a line, or correct captions before export.</li>
                   <li>Export captions or a captioned video.</li>
                 </ol>
-              <!-- anatomy:model:start -->
-              <figure class="product-model iso" id="together-model" data-working-model="together" data-no-translate aria-labelledby="together-model-title">
-                <div class="model-heading"><span>FIG 01</span><h3 id="together-model-title">Together television</h3></div>
-                <div class="model-plate">
-                  <div class="app-scene" data-app-kind="tv">
-                    <svg class="iso-svg app-housing" viewBox="0 0 640 400" preserveAspectRatio="none" aria-hidden="true"><title>Together television with a coastal video, captions, language controls, and a two-foot stand.</title></svg>
-                    <div class="app-screen" data-app-surface="together"><section class="together-screen" data-app-name="Together" aria-label="Together sample television">
-      <div class="together-player" data-app-region="player">
-        <video class="together-video" data-model-video muted playsinline preload="metadata" poster="/assets/media/together-coast.svg?v=6e638e0075ae" aria-label="Coastal path and water sample video"><source src="/assets/media/together-coast.mp4?v=291969a848fd" type="video/mp4"></video>
-        <header class="together-topbar"><strong class="player-capsule">Together</strong><span class="app-sample-badge">LOCAL SAMPLE VIDEO</span></header>
-        <div class="together-captions" data-app-region="captions" aria-live="off"><p class="together-caption-original" data-model-text="sourceCaption">The path follows the water.</p><p class="together-caption-translated" data-model-region="translatedCaption" data-model-text="translatedCaption" lang="es" hidden></p></div>
-      </div>
-      <div class="together-tv-chrome">
-        <div class="together-timeline" data-app-region="timeline"><span data-model-text="elapsed">0:00</span><label class="screen-reader-only" for="together-seek">Sample video time</label><input id="together-seek" type="range" min="0" max="12" step=".1" value="0" data-model-action="time" aria-label="Sample video time in seconds" disabled><span data-model-text="remaining">−0:12</span></div>
-        <div class="together-languages" data-app-region="languages"><span class="together-source">Source · English</span><label>Translation <select data-model-action="translation" aria-label="Caption translation" disabled><option value="off">Off</option><option value="es">Español</option><option value="ja">日本語</option></select></label><button type="button" data-model-action="play" data-model-icon-action aria-label="Play sample video" disabled><span data-model-text="playbackSymbol" aria-hidden="true">▶</span></button></div>
-        <p class="together-media-status" data-model-text="mediaStatus" role="status">Sample ready to play.</p>
-      </div>
-    </section></div>
-                  </div>
-                  <div class="model-footer"><span class="model-hint">Local coastal video · original and translated captions</span><output data-model-readout aria-live="off">0.0 / 12 s · The path follows the water. · Translation off.</output></div>
-                </div>
-                <div class="model-controls" data-model-controls role="group" aria-label="Try the together model" hidden><p class="model-motion-note" data-model-motion-note hidden>Reduced motion is on. Use the television timeline to explore the captions.</p><button type="button" data-model-action="reset" class="model-reset">Reset</button></div>
-                <p class="model-status" data-model-status aria-live="polite" aria-atomic="true"></p>
-                <figcaption>Play the local coastal video on the television. English captions stay visible; select Spanish or Japanese on the TV to add a translation. The timeline seeks the actual video.</figcaption>
-              </figure>
-              <!-- anatomy:model:end -->
               </section>
 
-              <section class="together-section" id="capabilities" aria-labelledby="capabilities-title">
-                <p class="together-section__index" aria-hidden="true">02 / CAPABILITIES</p>
-                <h2 class="together-section__title" id="capabilities-title">Capabilities</h2>
-                <dl class="together-data">
+              <section class="product-section" id="capabilities" aria-labelledby="capabilities-title">
+                <p class="product-section__index" aria-hidden="true">02 / CAPABILITIES</p>
+                <h2 class="product-section__title" id="capabilities-title">Capabilities</h2>
+                <dl class="product-data">
                   <div>
                     <dt>Captions</dt>
                     <dd>Use realtime on-device speech transcription, selectable caption tracks already in the video, or supported sidecar captions.</dd>
@@ -183,28 +154,29 @@
               </section>
 
 
-              <section class="together-section" id="access" aria-labelledby="access-title">
-                <h2 class="together-section__title" id="access-title">Free access and Together Unlimited</h2>
+              <section class="product-section" id="access" aria-labelledby="access-title">
+                <p class="product-section__index" aria-hidden="true">03 / ACCESS</p>
+                <h2 class="product-section__title" id="access-title">Free access and Together Unlimited</h2>
                 <p>Local playback and existing captions stay free. You can also try 30 minutes of generated captions and translation while video plays, and complete one single-video export. The two allowances are independent.</p>
                 <p>Together Unlimited offers monthly and annual subscriptions with the same features, including ongoing caption generation, translation, complete transcript tools, and unlimited exports. Prices and billing periods appear in the App Store purchase screen.</p>
-                <p class="together-section__action"><a href="/terms">[ TOGETHER TERMS → ]</a></p>
+                <p class="product-section__action"><a href="/terms">[ TOGETHER TERMS → ]</a></p>
               </section>
 
-              <section class="together-section" id="privacy" aria-labelledby="privacy-title">
-                <p class="together-section__index" aria-hidden="true">03 / PRIVACY</p>
-                <h2 class="together-section__title" id="privacy-title">Privacy</h2>
+              <section class="product-section" id="privacy" aria-labelledby="privacy-title">
+                <p class="product-section__index" aria-hidden="true">04 / PRIVACY</p>
+                <h2 class="product-section__title" id="privacy-title">Privacy</h2>
                 <p>
                   Together does not collect personal data. The app has no account, advertising, analytics, tracking, or crash-report upload. Kaizōsha does not receive the videos, audio, captions, transcripts, language choices, export history, or preferences used in Together.
                 </p>
                 <p>
                   Apple frameworks process your media and captions on the device. In versions with iCloud Sync, you can choose to sync library videos and folders through your private iCloud Drive. Kaizōsha cannot access those copies.
                 </p>
-                <p class="together-section__action">
+                <p class="product-section__action">
                   <a href="/privacy">[ READ THE TOGETHER PRIVACY NOTICE → ]</a>
                 </p>
               </section>
 
-              <p class="together-eof" aria-label="End of Together product details">004 / TOGETHER / EOF</p>
+              <p class="product-eof" aria-label="End of Together product details">005 / TOGETHER / EOF</p>
             </div>
           </div>
         </article>
@@ -219,75 +191,6 @@
           <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">modscan</span></h2></div>
         </article>
       </div>
-
-      <script>
-        (() => {
-          const root = document.documentElement;
-
-          try {
-            const allowedSlots = new Set([
-              "top-left",
-              "top-right",
-              "bottom-left",
-              "bottom-right",
-            ]);
-            const main = document.querySelector(".home-main[data-default-slot]");
-            const currentUrl = new URL(window.location.href);
-            const requestedSlot = currentUrl.searchParams.get("slot");
-            const requestedScroll = Number.parseFloat(
-              currentUrl.searchParams.get("scroll") ?? "",
-            );
-            const defaultSlot = main?.dataset.defaultSlot;
-
-            if (
-              main &&
-              allowedSlots.has(requestedSlot) &&
-              allowedSlots.has(defaultSlot)
-            ) {
-              const activeCell = main.querySelector(".product-cell.is-active");
-              const previousSlot = activeCell?.dataset.productSlot;
-              const destinationCell = main.querySelector(
-                `.product-cell[data-product-slot="${requestedSlot}"]`,
-              );
-
-              if (
-                activeCell &&
-                destinationCell &&
-                previousSlot !== requestedSlot
-              ) {
-                destinationCell.dataset.productSlot = previousSlot;
-                activeCell.dataset.productSlot = requestedSlot;
-              }
-
-              main.dataset.activeSlot = requestedSlot;
-            }
-
-            const scrollRegion = main?.querySelector(".product-scroll, .together-scroll");
-
-            if (
-              scrollRegion &&
-              Number.isFinite(requestedScroll) &&
-              requestedScroll > 0
-            ) {
-              scrollRegion.scrollTo({ top: requestedScroll, behavior: "instant" });
-            }
-
-            const cue = main?.querySelector("[data-product-cue]");
-            const productName = main?.dataset.activeProduct ?? "product";
-
-            if (cue) {
-              cue.textContent = window.matchMedia(
-                "(hover: hover) and (pointer: fine)",
-              ).matches
-                ? `[ SCROLL TO OPEN ${productName} ↓ ]`
-                : `[ SWIPE UP TO OPEN ${productName} ↑ ]`;
-            }
-          } finally {
-            root.classList.remove("product-page-booting");
-          }
-        })();
-      </script>
-      <script src="/assets/scripts/together-product.js?v=20260821-seamless-handoff-v4"></script>
 
       <a class="home-logo is-ready" href="https://kaizosha.org/" aria-label="Return to Kaizōsha">
         <span class="brand-lockup" aria-hidden="true">
