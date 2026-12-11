@@ -68,8 +68,8 @@
       id="main-content"
       data-file="TOGETHER / README.md"
       data-active-product="Together"
-      data-default-slot="top-left"
-      data-active-slot="top-left"
+      data-default-slot="bottom-right"
+      data-active-slot="bottom-right"
       tabindex="-1"
       aria-labelledby="product-title"
     >
@@ -78,12 +78,21 @@
         <nav class="home-pagination product-return" aria-label="Product navigation">
           <a href="https://tlpinch.kaizosha.org/" data-product-previous aria-label="Open the previous Kaizōsha product, TL;Pinch">[ PREV ]</a>
           <span aria-hidden="true">/</span>
-          <a href="https://sekai.kaizosha.org/" data-product-next aria-label="Open the next Kaizōsha product, Sekai">[ NEXT ]</a>
+          <a href="https://hush.kaizosha.org/" data-product-next aria-label="Open the next Kaizōsha product, Hush">[ NEXT ]</a>
         </nav>
       </header>
 
       <div class="home-products has-active" role="list" aria-label="Kaizōsha products">
-        <article class="product-cell is-active" data-product-slot="top-left" role="listitem">
+        <article class="product-cell" data-product-slot="top-left" role="listitem" aria-hidden="true">
+          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">ModScan</span></h2></div>
+        </article>
+        <article class="product-cell" data-product-slot="top-right" role="listitem" aria-hidden="true">
+          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">Sekai</span></h2></div>
+        </article>
+        <article class="product-cell" data-product-slot="bottom-left" role="listitem" aria-hidden="true">
+          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">TL;Pinch</span></h2></div>
+        </article>
+        <article class="product-cell is-active" data-product-slot="bottom-right" role="listitem">
           <div
             class="product-cell__content product-scroll"
             id="together-detail"
@@ -96,7 +105,7 @@
                 <span class="product-cell__name">Together</span>
               </h1>
               <div class="product-cell__detail" id="product-detail-together">
-                <p class="product-cell__eyebrow" aria-hidden="true">product / 01</p>
+                <p class="product-cell__eyebrow" aria-hidden="true">product / 05</p>
                 <p class="product-cell__description">
                   Watch videos from your local library with on-device captions and translation. Review transcripts and export subtitles or captioned video.
                 </p>
@@ -180,16 +189,6 @@
             </div>
           </div>
         </article>
-
-        <article class="product-cell" data-product-slot="top-right" role="listitem" aria-hidden="true">
-          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">Sekai</span></h2></div>
-        </article>
-        <article class="product-cell" data-product-slot="bottom-left" role="listitem" aria-hidden="true">
-          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">Hush</span></h2></div>
-        </article>
-        <article class="product-cell" data-product-slot="bottom-right" role="listitem" aria-hidden="true">
-          <div class="product-cell__content"><h2 class="product-cell__heading"><span class="product-cell__name">modscan</span></h2></div>
-        </article>
       </div>
 
       <a class="home-logo is-ready" href="https://kaizosha.org/" aria-label="Return to Kaizōsha">
@@ -221,7 +220,7 @@
         </nav>
         <span class="home-statusbar__end">
           <span data-language-slot></span>
-          <span class="home-statusbar__product" aria-hidden="true">001 / TOGETHER / DEV</span>
+          <span class="home-statusbar__product" aria-hidden="true">005 / TOGETHER / DEV</span>
         </span>
       </footer>
     </main>
